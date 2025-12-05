@@ -1,0 +1,4 @@
+__pycache__/
+out/ 
+compounds_cid_1_500000.jsonl
+venv/
